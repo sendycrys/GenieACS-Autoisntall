@@ -21202,5 +21202,9 @@
   {
     "_id": "ui.index.0.parameters.13",
     "value": "VirtualParameters.hotspotdevices"
+  },
+  {
+    "_id": "ui.index.0.parameters.14",
+    "value": "VirtualParameters.WifiSSID"
   }
 ]
