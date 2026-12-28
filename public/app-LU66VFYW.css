@@ -22,7 +22,21 @@ html{line-height:1.15;-ms-text-size-adjust:100%;-webkit-text-size-adjust:100%}bo
   --status-yellow: 38 92% 50%;
 }
 
-/* Ambient Cyber Glow Background */
+/* Ambient Cyber Glow Background & 90% Desktop Scale */
+html {
+  background-color: #060911 !important;
+  min-height: 100% !important;
+}
+
+@media (min-width: 769px) {
+  html {
+    zoom: 0.9;
+  }
+  body {
+    min-height: 111.1111vh !important;
+  }
+}
+
 body {
   background-color: #060911 !important;
   background-image: 
@@ -34,7 +48,8 @@ body {
   font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif !important;
   letter-spacing: -0.01em;
   -webkit-font-smoothing: antialiased;
-  min-height: 100vh !important;
+  height: auto !important;
+  min-height: 100% !important;
   overflow-x: hidden !important;
 }
 
@@ -645,6 +660,15 @@ h1, #content > h1 {
   transition: opacity 0.2s ease, filter 0.2s ease !important;
 }
 
+.donut-wrap > svg > a {
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+.donut-wrap > svg > a:hover {
+  opacity: 1;
+}
+
 .donut-wrap > svg > a:hover path,
 .donut-wrap > svg > path:hover {
   filter: brightness(1.18);
@@ -652,10 +676,10 @@ h1, #content > h1 {
 
 .donut-wrap > svg > a > text {
   font-family: 'JetBrains Mono', monospace;
-  font-size: 11px;
-  font-weight: 700;
+  font-size: 9.5px;
+  font-weight: 800;
   fill: #ffffff;
-  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.9);
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.95);
   pointer-events: none;
 }
 
@@ -2264,6 +2288,15 @@ input:checked + .arb-slider:before {
   display: flex;
   align-items: center;
   justify-content: center;
+}
+
+@media (min-width: 769px) {
+  #content.page-login {
+    min-height: 111.1111vh !important;
+  }
+  .login-stage {
+    min-height: calc(111.1111vh - 56px);
+  }
 }
 
 .login-backdrop {
